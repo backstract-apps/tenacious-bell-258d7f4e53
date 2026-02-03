@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: tenacious-bell-258d7f4e53-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: tenacious-bell-258d7f4e53
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
